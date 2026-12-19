@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+*.log
+/sources/qa-*.png
+/sources/copy.json
+/sources/resultats.json
+/sources/limites.json
+/sources/migration.json

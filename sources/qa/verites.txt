@@ -1,0 +1,120 @@
+8|Bleu, blanc, rouge
+8-9|Rouget de Lisle
+8|Marianne
+8|La prise de la Bastille et la fête de la Fédération
+8|Le drapeau bleu, blanc, rouge
+8, 10|Le français
+6|Liberté, Égalité, Fraternité
+6, 78|La Déclaration des droits de l’homme et du citoyen
+7|La fraternité
+6-7|D’une discrimination interdite
+7|La fraternité
+6-7|L’égalité
+11|La loi de 1905
+10|La liberté de croire, de changer de religion ou de ne pas croire
+10-11|Le 9 décembre
+11-13|Elle reste neutre et traite chacun de la même façon
+12|Garder sa croix pendant la démarche
+13|Il doit suivre le cours
+10|Indivisible, laïque, démocratique et sociale
+11-12|En critiquer les idées
+13|Un collège public
+14|Social
+14|Au peuple
+10|Respecter sa décision personnelle
+17|18 ans
+17|En 1944
+17|L’isoloir
+17, 19|Municipales et européennes
+14, 16|Le référendum
+17|À la mairie compétente
+16|5 ans
+16|Les élections législatives
+16|Au suffrage universel indirect
+18|Le président de la République
+16|L’Assemblée nationale et le Sénat
+17|Le Conseil constitutionnel
+19|La commune
+19|Le département
+19|La région
+19|Le préfet
+19|18
+19|6 ans
+22|Le traité de Maastricht
+23|À Strasbourg
+22|12
+23|Le 9 mai
+23|En 2002
+22|27
+26-27|La liberté d’expression
+28|Le secret médical
+28|Le respect dû à chaque personne
+28|Respecter ton refus
+28, 68|Respecter le secret médical
+12, 26-27|Des poursuites judiciaires
+30|La présomption d’innocence
+30|Le Défenseur des droits
+31|1901
+30|L’aide juridictionnelle
+31|Le déclarer au préalable à l’administration
+30|La liberté de réunion
+32-33|Contravention, délit, crime
+34|Un droit et un devoir civique
+34|À financer les services publics
+34|Respecter le résultat et continuer le débat
+34|Déclarer exactement les revenus concernés
+32, 34|La respecter et militer pour sa modification
+35|16 ans
+35|Journée défense et citoyenneté
+31, 35|La Charte de l’environnement
+36, 69|Alerter aussitôt les secours
+35, 66|Emporter ses déchets pour les trier
+35|Faire son recensement citoyen
+39|Clovis
+39|La guerre de Cent Ans
+39|Henri IV
+40|1792
+40-41|Napoléon Bonaparte
+42|En 1848
+43|Jules Ferry
+43|L’armistice de la Première Guerre mondiale
+44|Charles de Gaulle
+44|En Normandie
+45|1958
+46|1981
+51|La Seine
+51|La Loire
+51|Les Pyrénées
+51|Les Alpes
+52|La Guyane
+49|La Méditerranée
+54|Au Louvre
+54|Le musée d’Orsay
+55|Charles Baudelaire
+55|George Sand
+56|L’Exposition universelle de 1889
+58|Le 21 juin
+62|Le bail
+62|Le notaire
+62|La mairie du lieu du projet
+62|Fournir un logement décent
+64|L’assurance habitation
+63-64|Un permis de conduire valide de la catégorie adaptée
+68|En 1945
+68|À justifier ses droits à l’Assurance Maladie
+68|La CPAM
+68|Couvrir certains frais restant après l’Assurance Maladie
+68|Ne pas avancer tout ou partie des frais pris en charge
+69|112
+70|35 heures
+70|Le salaire minimum interprofessionnel de croissance
+71|Le CDI
+71|Contrat à durée déterminée
+71|France Travail
+71|L’allocation d’aide au retour à l’emploi
+73|Le mariage civil en mairie
+73|Le consentement libre des deux personnes
+74-75|Protéger l’enfant et assurer son éducation
+75|De 3 à 16 ans
+75|À la mairie
+75|Il est accueilli à l’école et y apprend le français

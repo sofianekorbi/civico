@@ -1,0 +1,19 @@
+{
+  "name": "civico",
+  "private": true,
+  "version": "1.0.1-rc.1",
+  "description": "Préparation locale à l’examen civique de naturalisation",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node test.cjs",
+    "audit:local": "node qa/controle.cjs .. resultats.json && node qa/limites.cjs .. limites.json"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "sharp": "0.35.5",
+    "playwright": "1.62.1",
+    "axe-core": "4.10.3"
+  }
+}

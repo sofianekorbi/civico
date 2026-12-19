@@ -1,0 +1,270 @@
+#1
+Paroles de l’hymne|p2
+Questions admissibles au recrutement|p10
+Déclaration de revenus|p65
+Financement collectif|q63
+Nature du droit associatif|l10
+Expression en ligne|q54
+Prénom républicain|q3
+Incarnation de la République|q3
+Lieux d’inscription de la devise|c7
+Symboles constitutionnels|p5
+Outrage au drapeau|-
+Création de la Sécurité sociale|q103
+Commémoration nationale|q4
+Coiffe de Marianne|l1
+Sens de la fraternité|q9
+Emblème sportif|c5
+Devise|q7
+Droit de s’associer|l10
+Limites des libertés|l2
+Caractères constitutionnels de la République|q19
+Marianne dans les documents administratifs|p3
+Égalité de traitement|q12
+Changement de conviction|q14
+Neutralité des pouvoirs publics|q16
+Usager en mairie|q17
+Financement des cultes|-
+Séparation, année|q13
+Portée de la séparation|q13
+Garantie de la laïcité|q14
+Journée de la laïcité|q15
+#2
+Signes discrets en classe|l3
+Antisémitisme|-
+Texte de séparation|q13
+Services soumis à la neutralité|l3
+Définition de la laïcité|l3
+Charte scolaire|p18
+Obligations des agents publics|q16
+Athéisme|p14
+#3
+Nomination du chef du gouvernement|q34
+Éligibilité présidentielle|-
+Souveraineté|q23
+Scrutin municipal|l7
+Obligation d’inscription électorale|p30
+Conditions de vote à la présidentielle|q25
+Éligibilité municipale|p28
+Autorités élues|l6
+Attributions du maire|p37
+Éligibilité présidentielle, deuxième occurrence|-
+Inscription électorale au guichet|q30
+Majorité électorale|q25
+Caractère facultatif du vote|q62
+Respect des lois|q66
+Élection des députés|q32
+Adoption des lois|l6
+Trois pouvoirs|l6
+État de droit|p35
+Durée des mandats municipaux|q42
+Législatives|q32
+Quinquennat|q31
+Mandat des députés|p32
+Mandat des sénateurs|c33
+Conduite du gouvernement|l6
+Liberté d’affiliation politique|-
+Sanction du vol|l6
+Collèges publics|q38
+Écoles primaires publiques|l7
+Désignation du maire|p42
+#4
+Transports des régions|c39
+Révision de la Constitution|p29
+Intérim de la présidence|-
+Contrôle constitutionnel|q36
+Conditions de candidature présidentielle|-
+Nombre de départements|-
+Niveaux territoriaux|l7
+Représentation de l’État|q40
+Fonction présidentielle|l6
+Fonction du Premier ministre|l6
+Défenseur des droits|q56
+Naissance de la citoyenneté de l’Union|p43
+Élargissement de 2013|-
+Compositeur de l’hymne européen|-
+Journée de l’Europe|q46
+Localisation de la BCE|-
+Localisation de la Commission|l8
+Composition du Parlement européen|l8
+Suffrage municipal dans un autre État membre|q28
+Effectif de l’Union en 2025|p48
+Date de Maastricht|q43
+Traité européen|q43
+Brexit|c48
+Devise de l’Union|-
+Hymne de l’Union|-
+Étoiles du drapeau de l’Union|q45
+Électeurs du Parlement européen|l8
+Siège du Parlement européen|q44
+#5
+Droit de grève|-
+Limites des droits et ordre public|p59
+Citation de la Déclaration de 1789|p8
+Liberté et préjudice à autrui|l2
+Premier article constitutionnel|q19
+Presse libre|p49
+Libre circulation|-
+Statut de citoyen|-
+Notion de droits fondamentaux|p51
+Sûreté individuelle|-
+Fondement des droits et devoirs|p8
+Égalité dans la Déclaration de 1789|p8
+Dignité humaine|q51
+Expression des opinions|q49
+Droits après interpellation|p55
+Liberté de ne pas croire|q14
+Majorité numérique|-
+Tabagisme dans les lieux publics|-
+Moto et permis|p102
+Solidarité|q11
+Pluralité de mariages|-
+Déclaration fiscale annuelle|p65
+Assistance à une personne en danger|q70
+Statut du juré|-
+Âge de vente de l’alcool|-
+Infractions routières|p61
+Privation des droits civiques|-
+Accès à la carte d’identité|-
+Limites à l’expression|q54
+#6
+Convocation comme juré|-
+Majorité civile|l5
+Responsabilité civique|q62
+Gravité pénale|q61
+Citoyenneté en ligne|-
+Mémoire collective|-
+Composition d’un jury|-
+Conséquence d’une privation de droits|p25
+#7
+Codification napoléonienne|-
+Présidents de la Ve République|l14
+Réformes scolaires de la IIIe République|l14
+Sens du 14 juillet|q4
+Changement de régime en 1958|q83
+Fondateurs de l’Europe|l8
+Simone Veil|-
+Débarquement allié|q82
+Sacre des rois|-
+Exécution du roi|-
+Début de la Révolution|c76
+Début du Premier Empire|q77
+Personnalité républicaine|l14
+Date de l’appel de Londres|q81
+Génocide des Juifs|-
+Anciennes colonies|-
+Réformateur de l’école|q79
+Élection présidentielle directe, date|p31
+Fondation de l’Union|q43
+Dates du second conflit mondial|p81
+Dates de la Grande Guerre|p80
+Président lors de l’abolition de la peine capitale|c84
+Victoire de mai 1945|l14
+Communauté de 1951|-
+Résistance|q81
+Armistice|q80
+Abolition définitive de l’esclavage|q78
+Acteurs de l’abolition|c78
+Gratuité de l’instruction publique|l14
+Vote des femmes|q26
+#8
+Organisation internationale de 1945|-
+Date d’adoption de l’euro|p47
+Libération de la capitale|-
+Commerce triangulaire, port|-
+Philosophie et esclavage|-
+Bibliographie de Victor Hugo|-
+Peinture française|p92
+Spécialité régionale|-
+Marie Curie|-
+Peintre du tableau révolutionnaire|-
+Musée de la Joconde|q91
+Château royal|-
+Art pariétal|-
+Nymphéas|p92
+Visites patrimoniales gratuites|-
+Premier mai|l16
+Compositeur de l’hymne français|q2
+Origine de la tour Eiffel|q95
+Frontière alpine|l15
+Molière|-
+Baudelaire|q93
+George Sand|q94
+Simone de Beauvoir|-
+Albert Camus|-
+Marguerite Yourcenar|-
+Cézanne|-
+Rodin|-
+Musique française|q2
+Renoir|-
+Musées de la capitale|l16
+#9
+Monument insulaire normand|-
+Grandes métropoles|p90
+Antilles|-
+Îles françaises|-
+Point culminant|p88
+Îles de l’océan Indien|-
+Frontière brésilienne|c89
+Base spatiale|-
+Façades maritimes|q90
+Bras de mer franco-britannique|l15
+Départements insulaires|-
+Outre-mer|p89
+Population en 2025|-
+Port principal|p90
+Régions métropolitaines|c41
+Frontière des Pyrénées|q87
+Île au large de l’Afrique australe|-
+Chef-lieu en Auvergne-Rhône-Alpes|-
+Chef-lieu breton|-
+Chef-lieu en Provence-Alpes-Côte d’Azur|-
+Département créé en 2011|-
+Sports d’hiver|-
+Fleuve parisien|q85
+#10
+Lieu de déclaration de naissance|q37
+Aménagement par le locataire|-
+Mariage reconnu|q115
+Stationnement réservé|-
+Appareils en panne|-
+Obligation de déclaration de naissance|p37
+Délai pour déclarer une naissance|-
+Police secours|l18
+SAMU|l18
+Inscription scolaire|q119
+Exercice de l’autorité après divorce|p117
+Aide pour frais de justice|q58
+Initiative du divorce|-
+Organisme de remboursement|q105
+Contraception|-
+Confidentialité médicale|q53
+Utilité de la carte Vitale|q104
+Complémentaire santé|q106
+Tiers payant|q107
+Affiliation à l’Assurance Maladie|p104
+IVG|-
+Travail dissimulé|-
+Salaire minimum|q110
+Recherche d’emploi, démarche initiale|p113
+Durée légale du travail|q109
+Congé parental|-
+Création d’entreprise et séjour|-
+Entrepreneuriat féminin|-
+Règles du travail|l19
+Juridiction prud’homale|-
+#11
+Liberté syndicale|-
+Licenciement et grossesse|-
+Durée de l’instruction obligatoire|q118
+Sanction de la non-instruction|-
+Mission des parents|q117
+Absences autorisées|-
+Fin de l’instruction obligatoire|q118
+Début de l’instruction obligatoire|q118
+Passage au collège|l20
+Représentation des parents|-
+Élèves allophones|q120
+Accueil du handicap|-
+Congé de paternité|-
+Interdiction des châtiments corporels|-
